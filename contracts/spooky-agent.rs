@@ -103,14 +103,4 @@ pub trait SpookyAgent {
     fn phantom_trades(&self, user: &ManagedAddress) -> VecMapper<PhantomTrade<Self::Api>>;
 
     #[storage_mapper("zombieContracts")]
-    fn zombie_contracts(&self) -> SetMapper<ManagedAddress>;
-}
-
-// Custom types
-#[derive(TopEncode, TopDecode, NestedEncode, NestedDecode, TypeAbi, Clone)]
-pub struct PhantomTrade<M: ManagedTypeApi> {
-    pub token_id: TokenIdentifier<M>,
-    pub amount: BigUint<M>,
-    pub timestamp: u64,
-    pub cursed: bool,
-}
+    fn zombie_contracts(&self)
