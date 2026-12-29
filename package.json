@@ -61,7 +61,7 @@
     "crypto": "^1.0.1",
     "axios": "^1.5.0",
     "web3": "^4.0.0",
-    "@multiversx/sdk-core": "^12.0.0",
+    "@multiversx/sdk-core": "^16.1.0",
     "@multiversx/sdk-wallet": "^4.0.0",
     "dotenv": "^16.0.0"
   },
